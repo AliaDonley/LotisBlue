@@ -20,7 +20,7 @@ foreach $fi (@ARGV){
                 $a = <IN>;
                 $a = <IN>;
                 chomp($a);
-                $a =~ m/:\s+(\-[0-9\.]+)/ or die "can't find the ll: $a\n";
+                $a =~ m/:\s+(-?[0-9\.eE+-]+)/ or die "can't find the ll: $a\n";
                 $ll = $1;
                 close(IN);
                 print "starting ll = $ll\n";
@@ -31,7 +31,7 @@ foreach $fi (@ARGV){
                         $a = <IN>;
                         $a = <IN>;
                         chomp($a);
-                        $a =~ m/:\s+(\-[0-9\.]+)/ or die "can't find the ll: $a\n";
+                        $a =~ m/:\s+(-?[0-9\.eE+-]+)/ or die "can't find the ll: $a\n";
                         $llt = $1;
                         if($llt > $ll){
                                 $ll = $llt;
